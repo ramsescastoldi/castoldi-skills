@@ -1,0 +1,25 @@
+name = "transcritor-audio"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[ai]
+binding = "AI"
+
+[[kv_namespaces]]
+binding = "STATE"
+id = "e28c86f6f7d4412cbb89af673694066f"
+
+[vars]
+EVOLUTION_URL = "https://evolution.srv1662375.hstgr.cloud"
+INSTANCE = "bot-vendas"
+OWNER_NUMBER = "556592657008"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[observability]
+enabled = true
+
+# Segredos (não ficam no repositório). Configure com:
+#   npx wrangler secret put EVOLUTION_APIKEY
+#   npx wrangler secret put HOOK_TOKEN
